@@ -1,2 +1,2 @@
 # Priya-Naik
-Hello, This is my Profile 
+Hello, I'am Priya Naik
